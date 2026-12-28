@@ -5,7 +5,6 @@
     "claude-api@anthropic-agent-skills": true,
     "academy-guide@anthropic-agent-skills": true,
     "discernment-nudge@anthropic-agent-skills": true,
-    "last30days@last30days-skill": false,
     "ffmpeg-skill@ffmpeg-skill": true,
     "obsidian@obsidian-skills": true
   },
@@ -14,12 +13,6 @@
       "source": {
         "source": "github",
         "repo": "anthropics/skills"
-      }
-    },
-    "last30days-skill": {
-      "source": {
-        "source": "github",
-        "repo": "mvanhorn/last30days-skill"
       }
     },
     "ffmpeg-skill": {
