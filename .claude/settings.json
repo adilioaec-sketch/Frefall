@@ -5,7 +5,7 @@
     "claude-api@anthropic-agent-skills": true,
     "academy-guide@anthropic-agent-skills": true,
     "discernment-nudge@anthropic-agent-skills": true,
-    "last30days@last30days-skill": true,
+    "last30days@last30days-skill": false,
     "ffmpeg-skill@ffmpeg-skill": true,
     "obsidian@obsidian-skills": true
   },
