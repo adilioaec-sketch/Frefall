@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obscura": {
+      "command": "bash",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/.claude/obscura-mcp.sh"]
+    }
+  }
+}
