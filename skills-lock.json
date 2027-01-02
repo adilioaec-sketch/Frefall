@@ -1,5 +1,13 @@
 {
   "skills": {
+    "agent-browser": {
+      "commit": "e8d8cd2531f4b945c2d442b23cdadad7f80d3b80",
+      "computedHash": "36cf8ad2cbff53497cd8d3033903cd1f4221f89d26c1c975a7fef01a2e630172",
+      "installMode": "copy",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
     "design-md": {
       "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "computedHash": "3ef3ec56d64fc9eb34851b24f13bbbbef4413b8a02897b72af724215580aea3d",
@@ -14,6 +22,30 @@
       "installMode": "copy",
       "skillPath": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
       "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "03e803c058c5ce2c73de44cf0ebadb3945e136a4",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "03e803c058c5ce2c73de44cf0ebadb3945e136a4",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
       "sourceType": "github"
     },
     "react-vite-dashboard": {
@@ -126,6 +158,14 @@
       "installMode": "copy",
       "skillPath": "plugins/stitch-utilities/skills/taste-design/SKILL.md",
       "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "teach": {
+      "commit": "03e803c058c5ce2c73de44cf0ebadb3945e136a4",
+      "computedHash": "6bc7be78af568fde6118b80731e3499ce6a7ee031ecb8c135218dbb26406dee0",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "source": "mattpocock/skills",
       "sourceType": "github"
     }
   },
