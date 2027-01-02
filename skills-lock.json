@@ -8,6 +8,14 @@
       "source": "vercel-labs/agent-browser",
       "sourceType": "github"
     },
+    "agent-wrapped": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "df207cc7c937b38af4510692e62aa39ec1555389dcd0c5c74c8fb0a87c31e63a",
+      "installMode": "copy",
+      "skillPath": "skills/community/agent-wrapped/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "design-md": {
       "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "computedHash": "3ef3ec56d64fc9eb34851b24f13bbbbef4413b8a02897b72af724215580aea3d",
@@ -22,6 +30,22 @@
       "installMode": "copy",
       "skillPath": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
       "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "figma": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "cb01f2b7b1b5eeaf8fc2985ff3b417bf07c5a41d845b4f8a9e58ea31382bdb5e",
+      "installMode": "copy",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
       "sourceType": "github"
     },
     "frontend-design": {
@@ -48,6 +72,38 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "hyperframes": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "57a962b1acc38b35c3a3a78fe7a48ccdd046866cd86902a913e151c173db6ce1",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "d1774dd65671fce83dc63e57d1f4ad63f3e6198eefdeeb2a2c15dceae2599642",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "e42dc988157fc59f9ec9f0b0cc4b8e6b597519970b0c845ffa035920cbeda06a",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "035689020d0dff15268de5730d81c551f29087c4b2942408dccea15dcb7f897d",
+      "installMode": "copy",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "react-vite-dashboard": {
       "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "computedHash": "094048add8e894a250404b69fae63301d14913bdaf8c8682a9f2da4dc2e4ce29",
@@ -64,6 +120,22 @@
       "source": "google-labs-code/stitch-skills",
       "sourceType": "github"
     },
+    "remotion-to-hyperframes": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "6e13cc87b514ce9254343962b06517a6ccbaf45c9fb4bc839c011af4ed83cfee",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "ccfa5ee999a94a8e4b51ea81ea8250555f2ab3916179077b606b1e2e148815e3",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "shadcn-ui": {
       "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "computedHash": "428d409f1cf74762dd6031bbdc45a3a7f6cc5e0fb4a24ca6f6ce6511939dfa2b",
@@ -78,6 +150,14 @@
       "installMode": "copy",
       "skillPath": "plugins/stitch-utilities/skills/site-md/SKILL.md",
       "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "slideshow": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "eff3c03fa826cf6005966b4cdd175ca88bd3e5ab5ecb5dc774ed39b29491ddbc",
+      "installMode": "copy",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "stitch-loop": {
@@ -150,6 +230,14 @@
       "installMode": "copy",
       "skillPath": "plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
       "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "d219774f50f87d1edb070c34d253e7d7557bdd88",
+      "computedHash": "7ed462f334781357707f7234c03f05a9c0490991c20fd4b16a598512feb4eff4",
+      "installMode": "copy",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "taste-design": {
